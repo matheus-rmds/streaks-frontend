@@ -1,4 +1,4 @@
-# Streaks — Front-end
+# Streaks - Front-end
 
 Interface web do **Streaks**, uma SPA (Single Page Application), sem frameworks.
 
