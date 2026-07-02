@@ -27,7 +27,7 @@ A API do Streaks (back-end) precisa estar rodando em `http://localhost:5000` ant
 git clone https://github.com/matheus-rmds/streaks-frontend
 ```
 
-Abra o arquivo `index.html` diretamente no navegador (duplo clique) — não é necessário servidor local, build ou instalação de dependências.
+Abra o arquivo `index.html` diretamente no navegador (duplo clique), não é necessário servidor local, build ou instalação de dependências.
 
 ## Funcionalidades
 
